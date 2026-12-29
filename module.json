@@ -20,34 +20,34 @@
     ],
     "packs": [
         {
-            "name": "dieborne-macros",
+            "name": "Dieborne-Macros",
             "label": "Dieborne-Macros",
             "path": "./packs/Dieborne-Macros",
             "type": "Macro"
         },
         {
-            "name": "dieborne-items",
+            "name": "Dieborne-Items",
             "label": "Dieborne-Items",
             "path": "./packs/Dieborne-Items",
             "type": "Item",
             "system": "custom-system-builder"
         },
         {
-            "name": "dieborne-actors",
+            "name": "Dieborne-Actors",
             "label": "Dieborne-Actors",
             "path": "./packs/Dieborne-Actors",
             "type": "Actor",
             "system": "custom-system-builder"
         },
         {
-            "name": "dieborne-item-templates",
+            "name": "Dieborne-Item-Templates",
             "label": "Dieborne-Item-Templates",
             "path": "./packs/Dieborne-Item-Templates",
             "type": "Item",
             "system": "custom-system-builder"
         },
         {
-            "name": "dieborne-actor-templates",
+            "name": "Dieborne-Actor-Templates",
             "label": "Dieborne-Actor-Templates",
             "path": "./packs/Dieborne-Actor-Templates",
             "type": "Actor",
