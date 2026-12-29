@@ -22,36 +22,39 @@
         {
             "name": "dieborne-macros",
             "label": "Dieborne-Macros",
-            "path": "./packs/dieborne-macros",
+            "path": "./packs/Dieborne-Macros",
             "type": "Macro"
         },
         {
             "name": "dieborne-items",
             "label": "Dieborne-Items",
-            "path": "./packs/dieborne-items",
+            "path": "./packs/Dieborne-Items",
             "type": "Item",
             "system": "custom-system-builder"
         },
         {
             "name": "dieborne-actors",
             "label": "Dieborne-Actors",
-            "path": "./packs/dieborne-actors",
+            "path": "./packs/Dieborne-Actors",
             "type": "Actor",
             "system": "custom-system-builder"
         },
         {
             "name": "dieborne-item-templates",
             "label": "Dieborne-Item-Templates",
-            "path": "./packs/dieborne-item-templates",
+            "path": "./packs/Dieborne-Item-Templates",
             "type": "Item",
             "system": "custom-system-builder"
         },
         {
             "name": "dieborne-actor-templates",
             "label": "Dieborne-Actor-Templates",
-            "path": "./packs/dieborne-actor-templates",
+            "path": "./packs/Dieborne-Actor-Templates",
             "type": "Actor",
             "system": "custom-system-builder"
         }
-    ]
+    ],
+    "url": "https://github.com/SCPMurloc/CSB-Dieborne",
+    "manifest": "https://github.com",
+    "download": "https://github.com/SCPMurloc/CSB-Dieborne/raw/refs/heads/main/csb-dieborne.zip"
 }
