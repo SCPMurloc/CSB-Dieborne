@@ -26,31 +26,10 @@
             "type": "Macro"
         },
         {
-            "name": "dieborne-items",
-            "label": "Dieborne-Items",
-            "path": "./packs/Dieborne-Items",
-            "type": "Item",
-            "system": "custom-system-builder"
-        },
-        {
-            "name": "dieborne-actors",
-            "label": "Dieborne-Actors",
-            "path": "./packs/Dieborne-Actors",
-            "type": "Actor",
-            "system": "custom-system-builder"
-        },
-        {
-            "name": "dieborne-item-templates",
-            "label": "Dieborne-Item-Templates",
-            "path": "./packs/Dieborne-Item-Templates",
-            "type": "Item",
-            "system": "custom-system-builder"
-        },
-        {
-            "name": "dieborne-actor-templates",
-            "label": "Dieborne-Actor-Templates",
-            "path": "./packs/Dieborne-Actor-Templates",
-            "type": "Actor",
+            "name": "dieborne-objects",
+            "label": "Dieborne Objects",
+            "path": "./packs/dieborne-objects",
+            "type": "Adventure",
             "system": "custom-system-builder"
         }
     ],
