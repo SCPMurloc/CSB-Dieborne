@@ -1,0 +1,91 @@
+Hooks.once("init", () => {
+  game.settings.register("csb-dieborne", "templatesImported", {
+    name: "Templates Imported",
+    scope: "world",
+    config: false,
+    type: Boolean,
+    default: false
+  });
+});
+
+Hooks.once("ready", async () => {
+  console.log("My CSB Customization | Initializing...");
+
+  // Import Item and Actor Templates once per world
+  if (game.user.isGM && !game.settings.get("csb-dieborne", "templatesImported")) {
+    try {
+      const packs = [
+        "csb-dieborne.Dieborne-Item-Templates",
+        "csb-dieborne.Dieborne-Actor-Templates"
+      ];
+
+      for (const packId of packs) {
+        const pack = game.packs.get(packId);
+
+        if (!pack) {
+          throw new Error(`Compendium not found: ${packId}`);
+        }
+
+        const imported = await pack.importAll();
+
+        console.log(
+          `My CSB Customization | Imported ${imported.length} entries from ${packId}.`
+        );
+      }
+
+      await game.settings.set(
+        "csb-dieborne",
+        "templatesImported",
+        true
+      );
+
+    } catch (error) {
+      console.error(
+        "My CSB Customization | Template import failed:",
+        error
+      );
+    }
+  }
+
+  const PACK_ID = "csb-dieborne.Dieborne-Macros";
+  const pack = game.packs.get(PACK_ID);
+
+  if (!pack) {
+    console.error("My CSB Customization | Compendium not found:", PACK_ID);
+    return;
+  }
+
+  async function executeMacro(name) {
+    try {
+      const index = await pack.getIndex();
+      const entry = index.find(item => item.name === name);
+
+      if (!entry) {
+        console.error(`My CSB Customization | Macro "${name}" not found.`);
+        return;
+      }
+
+      const macro = await pack.getDocument(entry._id);
+
+      if (!macro) {
+        console.error(`My CSB Customization | Could not load "${name}".`);
+        return;
+      }
+
+      await macro.execute();
+
+      console.log(`My CSB Customization | "${name}" executed.`);
+    } catch (error) {
+      console.error(
+        `My CSB Customization | Failed to execute "${name}":`,
+        error
+      );
+    }
+  }
+
+  await executeMacro("Focus Circles");
+  await executeMacro("Register Damage Button");
+  await executeMacro("Set Items On Button");
+
+  console.log("My CSB Customization | Initialized.");
+});

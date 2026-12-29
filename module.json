@@ -1,0 +1,57 @@
+{
+    "id": "my-csb-customization",
+    "title": "My CSB Customization",
+    "description": "Dieborne customization, macros, and templates.",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "My Custom Module"
+        }
+    ],
+    "compatibility": {
+        "minimum": "14",
+        "verified": "14"
+    },
+    "esmodules": [
+        "scripts/main.js"
+    ],
+    "styles": [
+        "styles/custom.css"
+    ],
+    "packs": [
+        {
+            "name": "dieborne-macros",
+            "label": "Dieborne-Macros",
+            "path": "./packs/dieborne-macros",
+            "type": "Macro"
+        },
+        {
+            "name": "dieborne-items",
+            "label": "Dieborne-Items",
+            "path": "./packs/dieborne-items",
+            "type": "Item",
+            "system": "custom-system-builder"
+        },
+        {
+            "name": "dieborne-actors",
+            "label": "Dieborne-Actors",
+            "path": "./packs/dieborne-actors",
+            "type": "Actor",
+            "system": "custom-system-builder"
+        },
+        {
+            "name": "dieborne-item-templates",
+            "label": "Dieborne-Item-Templates",
+            "path": "./packs/dieborne-item-templates",
+            "type": "Item",
+            "system": "custom-system-builder"
+        },
+        {
+            "name": "dieborne-actor-templates",
+            "label": "Dieborne-Actor-Templates",
+            "path": "./packs/dieborne-actor-templates",
+            "type": "Actor",
+            "system": "custom-system-builder"
+        }
+    ]
+}

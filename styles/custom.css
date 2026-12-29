@@ -1,0 +1,1548 @@
+﻿
+/* Hide only the original image on CSB Actor sheets */
+.custom-system-actor-content > .sheet-header > .profile-img-container {
+    display: none !important;
+}
+
+/* Darker background for all components with keys starting DBG_ */
+.application.sheet.actor.actor-v2 [data-key^="DBG_"] {
+    background-color: #493526;
+    padding: 4px 8px;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+/* Black SVG item pictures in character sheets */
+.application.sheet.actor.actor-v2 img[src$=".svg"],
+/* Black SVG item pictures in Item sheets */
+.application.sheet.custom-system.item.item-v2 img[src$=".svg"] {
+    filter: brightness(0);
+}
+
+.application.sheet.actor.actor-v2 a.content-link[data-type="Item"] {
+    color: black !important;
+}
+
+.application.sheet.custom-system.item.item-v2 a.content-link[data-type="Item"] {
+    color: black !important;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] table {
+    table-layout: fixed;
+    width: 100%;
+    background-color: #f3eee2;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] td:nth-child(1) {
+    width: 250px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] th:nth-child(2),
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] td:nth-child(2) {
+    width: 80px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] th:nth-child(3),
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] td:nth-child(3) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] th:nth-child(4),
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] td:nth-child(4) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] table {
+    table-layout: fixed;
+    width: 100%;
+    background-color: #f3eee2;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] td:nth-child(1) {
+    width: 330px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] th:nth-child(2),
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] td:nth-child(2) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] th:nth-child(3),
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] td:nth-child(3) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] table {
+    table-layout: fixed;
+    width: 100%;
+    background-color: #f3eee2;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] td:nth-child(1) {
+    width: 180px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] th:nth-child(2),
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] td:nth-child(2) {
+    width: 150px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] th:nth-child(3),
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] td:nth-child(3) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] th:nth-child(4),
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] td:nth-child(4) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keyEffectsHolder"] table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="keyEffectsHolder"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="keyEffectsHolder"] td:nth-child(1) {
+    width: 400px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keyHpE"] table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="keyHpE"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="keyHpE"] td:nth-child(1) {
+    width: 332px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keyDamageEffects"] table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="keyDamageEffects"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="keyDamageEffects"] td:nth-child(1) {
+    width: 332px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="NBG_"] {
+    background-color: #f3eee2;
+    padding: 4px 8px;
+    box-sizing: border-box;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+
+
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] table {
+    table-layout: fixed;
+    width: 100%;
+    background-color: #f3eee2;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] td:nth-child(1) {
+    width: 250px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] th:nth-child(2),
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] td:nth-child(2) {
+    width: 80px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] th:nth-child(3),
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] td:nth-child(3) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] th:nth-child(4),
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] td:nth-child(4) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="IGad"] table {
+    table-layout: fixed;
+    width: 100%;
+    background-color: #faf5e8;
+    border-radius: 4px;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    box-shadow: inset 0 0 0 1px #8C7643;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="IGad"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="IGad"] td:nth-child(1) {
+    width: 250px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="IGad"] th:nth-child(2),
+.application.sheet.actor.actor-v2 [data-key^="IGad"] td:nth-child(2) {
+    width: 80px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="IGad"] th:nth-child(3),
+.application.sheet.actor.actor-v2 [data-key^="IGad"] td:nth-child(3) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="IGad"] th:nth-child(4),
+.application.sheet.actor.actor-v2 [data-key^="IGad"] td:nth-child(4) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="LBG_"] {
+    background-color: #faf5e8;
+    border-radius: 4px;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+}
+
+/* Whole panel containing the tabs and content */
+.application.sheet.actor.actor-v2
+.custom-system-component-contents.fp_Panel2.custom-system-panel {
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    min-height: 600px;
+}
+
+/* Tab row */
+.application.sheet.actor.actor-v2 nav.custom-tabs {
+    background-color: #493526;
+    padding: 4px 8px;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+    /* Individual tabs */
+    .application.sheet.actor.actor-v2 nav.custom-tabs a.item {
+        color: #f5e9d0;
+        font-size: 0.75rem;
+        font-weight: 700;
+        padding: 6px 10px;
+        border: none;
+    }
+
+        /* Active tab */
+        .application.sheet.actor.actor-v2 nav.custom-tabs a.item.active {
+            color: #fff4d6;
+            background-color: #76532f;
+            border-bottom: 2px solid #e0b85c;
+        }
+
+        /* Hover */
+        .application.sheet.actor.actor-v2 nav.custom-tabs a.item:hover {
+            color: #ffffff;
+            background-color: #60452f;
+        }
+
+/* =========================================
+   SIMPLE LIGHT FANTASY — CSB ACTOR SHEETS
+   Foundry VTT v14
+   ========================================= */
+
+/*Number fields*/
+
+/* Hide the original visible number input for Focus only */
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key="keyFocus"]
+input.focus-circles-hidden {
+    display: none !important;
+}
+
+
+
+
+/* Six-circle layout */
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key="keyFocusCircles"]
+.focus-circles {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    gap: 2.5px;
+}
+
+/* Empty circle */
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key="keyFocusCircles"]
+.focus-circle {
+    box-sizing: border-box;
+    flex: 0 0 12px;
+    width: 12px;
+    height: 12px;
+    min-width: 12px;
+    min-height: 12px;
+    max-width: 12px;
+    max-height: 12px;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #5d142b;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: none;
+    cursor: pointer;
+    line-height: 1;
+}
+
+    /* Filled circle */
+    .application.sheet.actor.actor-v2
+    .custom-system-component-contents[data-key="keyFocusCircles"]
+    .focus-circle.is-filled {
+        background: #5d142b;
+    }
+
+    /* Hover */
+    .application.sheet.actor.actor-v2
+    .custom-system-component-contents[data-key="keyFocusCircles"]
+    .focus-circle:hover {
+        box-shadow: 0 0 2px #5d142b;
+    }
+
+
+
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents input[type="text"] {
+    background: transparent !important;
+    border: none;
+    box-shadow: none;
+}
+
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key^="keyCurrentHP"] input {
+    font-family: "Modesto Condensed", serif !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    line-height: 24px !important;
+    color: black;
+    background: #f3eee2;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key^="money"] input {
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key^="LText"] {
+    font-family: "Modesto Condensed", serif !important;
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    line-height: 24px !important;
+    color: #f5e9d0;
+}
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key^="BigText"] {
+    font-family: "Modesto Condensed", serif !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    line-height: 24px !important;
+    color: black;
+}
+
+
+/* CSB Label component — typography */
+.application.sheet.actor.actor-v2
+.custom-system-label.custom-system-label-title {
+    font-family: "Modesto Condensed", serif !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    line-height: 24px !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    position: relative;
+    top: 2px;
+    color: black;
+}
+
+.application.sheet.actor.actor-v2
+.custom-system-label.custom-system-label-subtitle {
+    font-family: "Modesto Condensed", serif !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    line-height: 24px !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    margin: 0;
+    position: relative;
+    top: 8px;
+    color: #7A0000;
+}
+
+
+/* =========================================
+   FANTASY FRAME — CSB KEY: basePanel
+   ========================================= */
+/* Fantasy panels — any number */
+
+.application.sheet.actor.actor-v2 header.window-header,
+.application.sheet.actor.actor-v2 header.window-header * {
+    color: white !important;
+}
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key^="fp_"] {
+    position: relative;
+    box-sizing: border-box;
+    padding: 4px;
+    background: #faf5e8;
+    color: #382d1e;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+}
+
+    /* Decorative inner border */
+    .application.sheet.actor.actor-v2
+    .custom-system-component-contents[data-key^="fp_"]::before {
+        content: "";
+        position: absolute;
+        inset: 4px;
+        border: 1px solid #c6aa74;
+        pointer-events: none;
+    }
+
+
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Weak."] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Resist."] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Imune."] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Weak"] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Resist"] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Imune"] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+
+.application.sheet.actor.actor-v2 .grid.grid-3col.flex-group-center {
+    row-gap: 0 !important;
+    column-gap: 0 !important;
+}
+
+.application.sheet.actor.actor-v2 {
+    --fantasy-bg: #f3eee2;
+    --fantasy-panel: #faf7ef;
+    --fantasy-panel-raised: #eae1cf;
+    --fantasy-gold: #98733d;
+    --fantasy-gold-dim: #c8b58f;
+    --fantasy-text: #352f26;
+    --fantasy-muted: #776d5d;
+    background: var(--fantasy-bg);
+    color: var(--fantasy-text);
+}
+
+    /* Main sheet background */
+    .application.sheet.actor.actor-v2 .window-content {
+        background: #dad6cb;
+        color: var(--fantasy-text);
+    }
+
+    /* Character header */
+    .application.sheet.actor.actor-v2 .sheet-header {
+        color: var(--fantasy-text);
+    }
+
+    /* Headings */
+    .application.sheet.actor.actor-v2 h1,
+    .application.sheet.actor.actor-v2 h2,
+    .application.sheet.actor.actor-v2 h3 {
+        color: var(--fantasy-gold);
+        border-color: var(--fantasy-gold-dim);
+    }
+
+    /* Inputs */
+    .application.sheet.actor.actor-v2 input,
+    .application.sheet.actor.actor-v2 select,
+    .application.sheet.actor.actor-v2 textarea {
+        background: #fffdf8;
+        color: var(--fantasy-text);
+        border: 1px solid var(--fantasy-gold-dim);
+        border-radius: 3px;
+    }
+
+    /* Buttons */
+    .application.sheet.actor.actor-v2 button {
+        background: var(--fantasy-panel-raised);
+        color: var(--fantasy-text);
+        border: 1px solid var(--fantasy-gold-dim);
+        border-radius: 3px;
+    }
+
+        .application.sheet.actor.actor-v2 button:hover {
+            border-color: var(--fantasy-gold);
+            color: var(--fantasy-gold);
+        }
+
+    /* Hide only the original Actor profile image */
+    .application.sheet.actor.actor-v2
+    .custom-system-actor-content > .sheet-header > .profile-img-container {
+        display: none !important;
+    }
+
+    .application.sheet.actor.actor-v2 [data-key^="TextE_"] {
+        background-color: #ffffff;
+        padding: 8px;
+        margin: 8 px;
+        box-sizing: border-box;
+        border-radius: 0;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        border-radius: 4px;
+        min-height: inherit;
+    }
+
+    .application.sheet.actor.actor-v2 [data-key^="TextE1_"] {
+        background-color: #ffffff;
+        padding: 8px;
+        margin: 8 px;
+        box-sizing: border-box;
+        border-radius: 0;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        border-radius: 4px;
+        min-height: inherit;
+    }
+
+.application.sheet.actor a.content-link {
+    background-color: #ffffff;
+}
+
+.application.sheet.actor .scg-picture,
+.application.sheet.actor .scg-picture-wrapper {
+    margin: 0 !important;
+}
+
+    .application.sheet.actor .scg-picture img {
+        margin: 0 !important;
+    }
+
+.application.sheet.actor.actor-v2
+details.custom-system-details-noHR > hr {
+    display: none !important;
+}
+
+/*ITEM CONFIGURATIONS*/
+
+.application.sheet.custom-system.item.item-v2 {
+    --fantasy-bg: #f3eee2;
+    --fantasy-panel: #faf7ef;
+    --fantasy-panel-raised: #eae1cf;
+    --fantasy-gold: #98733d;
+    --fantasy-gold-dim: #c8b58f;
+    --fantasy-text: #352f26;
+    --fantasy-muted: #776d5d;
+    background: var(--fantasy-bg);
+    color: var(--fantasy-text);
+}
+
+    /* Main sheet background */
+    .application.sheet.custom-system.item.item-v2 .window-content {
+        background: var(--fantasy-bg);
+        color: var(--fantasy-text);
+    }
+
+    /* Item header */
+    .application.sheet.custom-system.item.item-v2 .sheet-header {
+        background: var(--fantasy-panel);
+        border-bottom: 2px solid var(--fantasy-gold-dim);
+        color: var(--fantasy-text);
+    }
+
+    /* Headings */
+    .application.sheet.custom-system.item.item-v2 h1,
+    .application.sheet.custom-system.item.item-v2 h2,
+    .application.sheet.custom-system.item.item-v2 h3 {
+        color: var(--fantasy-gold);
+        border-color: var(--fantasy-gold-dim);
+    }
+
+    /* Inputs */
+    .application.sheet.custom-system.item.item-v2 input,
+    .application.sheet.custom-system.item.item-v2 select,
+    .application.sheet.custom-system.item.item-v2 textarea {
+        background: #fffdf8;
+        color: var(--fantasy-text);
+        border: 1px solid var(--fantasy-gold-dim);
+        border-radius: 3px;
+    }
+
+    /* Buttons */
+    .application.sheet.custom-system.item.item-v2 button {
+        background: var(--fantasy-panel-raised);
+        color: var(--fantasy-text);
+        border: 1px solid var(--fantasy-gold-dim);
+        border-radius: 3px;
+    }
+
+        .application.sheet.custom-system.item.item-v2 button:hover {
+            border-color: var(--fantasy-gold);
+            color: var(--fantasy-gold);
+        }
+
+    /* Item sheet tab navigation */
+    .application.sheet.custom-system.item.item-v2 nav.custom-tabs {
+        background-color: #493526;
+        padding: 4px 8px;
+        box-sizing: border-box;
+        border: 2px solid #98733d;
+        border-radius: 4px;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        row-gap: 0;
+    }
+
+        /* Individual tabs */
+        .application.sheet.custom-system.item.item-v2 nav.custom-tabs a.item {
+            color: #f5e9d0;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 6px 20px;
+            border: none;
+            background: transparent;
+        }
+
+
+            /* Hover: text color only */
+            .application.sheet.custom-system.item.item-v2 nav.custom-tabs a.item:hover {
+                color: #ffffff;
+                background: transparent;
+                border: none;
+            }
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="NBG_"] {
+        background-color: #f3eee2;
+        padding: 4px 8px;
+        box-sizing: border-box;
+        border-radius: 0;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        border-radius: 4px;
+    }
+
+
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="SBG_"] {
+        box-sizing: border-box;
+        border-radius: 0;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        border-radius: 4px;
+    }
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="TextE_"] {
+        background-color: #ffffff;
+        padding: 4px 8px;
+        box-sizing: border-box;
+        border-radius: 0;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        border-radius: 4px;
+        min-height: inherit;
+    }
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="TextE2_"] {
+        background-color: #ffffff;
+        padding: 4px 8px;
+        box-sizing: border-box;
+        border-radius: 4px;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        min-height: inherit;
+    }
+
+
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="BlankP_"] {
+        row-gap 0;
+        column-gap: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="LBG_"] {
+        background-color: #faf5e8;
+    }
+
+    .application.sheet.custom-system.item.item-v2
+    .custom-system-label.custom-system-label-title {
+        font-family: "Modesto Condensed", serif !important;
+        font-size: 24px !important;
+        font-weight: 700 !important;
+        line-height: 24px !important;
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+        position: relative;
+        top: 2px;
+        color: black;
+    }
+
+a.content-link[data-type="Item"] {
+    background-color: #e0e0e0 !important;
+}
+
+.application.sheet.actor.actor-v2 a.content-link[data-type="Item"] {
+    background-color: #e0e0e0 !important;
+}
+
+
+/* Hide only the original image on CSB Actor sheets */
+.custom-system-actor-content > .sheet-header > .profile-img-container {
+    display: none !important;
+}
+
+/* Darker background for all components with keys starting DBG_ */
+.application.sheet.actor.actor-v2 [data-key^="DBG_"] {
+    background-color: #493526;
+    padding: 4px 8px;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+/* Black SVG item pictures in character sheets */
+.application.sheet.actor.actor-v2 img[src$=".svg"],
+/* Black SVG item pictures in Item sheets */
+.application.sheet.custom-system.item.item-v2 img[src$=".svg"] {
+    filter: brightness(0);
+}
+
+.application.sheet.actor.actor-v2 a.content-link[data-type="Item"] {
+    color: black !important;
+}
+
+.application.sheet.custom-system.item.item-v2 a.content-link[data-type="Item"] {
+    color: black !important;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] table {
+    table-layout: fixed;
+    width: 100%;
+    background-color: #f3eee2;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] td:nth-child(1) {
+    width: 250px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] th:nth-child(2),
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] td:nth-child(2) {
+    width: 80px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] th:nth-child(3),
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] td:nth-child(3) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] th:nth-child(4),
+.application.sheet.actor.actor-v2 [data-key^="iWeapons"] td:nth-child(4) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] table {
+    table-layout: fixed;
+    width: 100%;
+    background-color: #f3eee2;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] td:nth-child(1) {
+    width: 330px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] th:nth-child(2),
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] td:nth-child(2) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] th:nth-child(3),
+.application.sheet.actor.actor-v2 [data-key^="iDefence"] td:nth-child(3) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] table {
+    table-layout: fixed;
+    width: 100%;
+    background-color: #f3eee2;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] td:nth-child(1) {
+    width: 180px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] th:nth-child(2),
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] td:nth-child(2) {
+    width: 150px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] th:nth-child(3),
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] td:nth-child(3) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] th:nth-child(4),
+.application.sheet.actor.actor-v2 [data-key^="iInventory"] td:nth-child(4) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keyEffectsHolder"] table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="keyEffectsHolder"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="keyEffectsHolder"] td:nth-child(1) {
+    width: 400px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keyHpE"] table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="keyHpE"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="keyHpE"] td:nth-child(1) {
+    width: 332px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keyDamageEffects"] table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="keyDamageEffects"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="keyDamageEffects"] td:nth-child(1) {
+    width: 332px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="NBG_"] {
+    background-color: #f3eee2;
+    padding: 4px 8px;
+    box-sizing: border-box;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+
+
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] table {
+    table-layout: fixed;
+    width: 100%;
+    background-color: #f3eee2;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] td:nth-child(1) {
+    width: 250px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] th:nth-child(2),
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] td:nth-child(2) {
+    width: 80px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] th:nth-child(3),
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] td:nth-child(3) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] th:nth-child(4),
+.application.sheet.actor.actor-v2 [data-key^="keySkills"] td:nth-child(4) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="IGad"] table {
+    table-layout: fixed;
+    width: 100%;
+    background-color: #faf5e8;
+    border-radius: 4px;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    box-shadow: inset 0 0 0 1px #8C7643;
+}
+
+
+.application.sheet.actor.actor-v2 [data-key^="IGad"] th:nth-child(1),
+.application.sheet.actor.actor-v2 [data-key^="IGad"] td:nth-child(1) {
+    width: 250px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="IGad"] th:nth-child(2),
+.application.sheet.actor.actor-v2 [data-key^="IGad"] td:nth-child(2) {
+    width: 80px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="IGad"] th:nth-child(3),
+.application.sheet.actor.actor-v2 [data-key^="IGad"] td:nth-child(3) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="IGad"] th:nth-child(4),
+.application.sheet.actor.actor-v2 [data-key^="IGad"] td:nth-child(4) {
+    width: 40px;
+}
+
+.application.sheet.actor.actor-v2 [data-key^="LBG_"] {
+    background-color: #faf5e8;
+    border-radius: 4px;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+}
+
+/* Whole panel containing the tabs and content */
+.application.sheet.actor.actor-v2
+.custom-system-component-contents.fp_Panel2.custom-system-panel {
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    min-height: 600px;
+}
+
+/* Tab row */
+.application.sheet.actor.actor-v2 nav.custom-tabs {
+    background-color: #493526;
+    padding: 4px 8px;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+    /* Individual tabs */
+    .application.sheet.actor.actor-v2 nav.custom-tabs a.item {
+        color: #f5e9d0;
+        font-size: 0.75rem;
+        font-weight: 700;
+        padding: 6px 10px;
+        border: none;
+    }
+
+        /* Active tab */
+        .application.sheet.actor.actor-v2 nav.custom-tabs a.item.active {
+            color: #fff4d6;
+            background-color: #76532f;
+            border-bottom: 2px solid #e0b85c;
+        }
+
+        /* Hover */
+        .application.sheet.actor.actor-v2 nav.custom-tabs a.item:hover {
+            color: #ffffff;
+            background-color: #60452f;
+        }
+
+/* =========================================
+   SIMPLE LIGHT FANTASY — CSB ACTOR SHEETS
+   Foundry VTT v14
+   ========================================= */
+
+/*Number fields*/
+
+/* Hide the original visible number input for Focus only */
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key="keyFocus"]
+input.focus-circles-hidden {
+    display: none !important;
+}
+
+
+
+
+/* Six-circle layout */
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key="keyFocusCircles"]
+.focus-circles {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    gap: 2.5px;
+}
+
+/* Empty circle */
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key="keyFocusCircles"]
+.focus-circle {
+    box-sizing: border-box;
+    flex: 0 0 12px;
+    width: 12px;
+    height: 12px;
+    min-width: 12px;
+    min-height: 12px;
+    max-width: 12px;
+    max-height: 12px;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #5d142b;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: none;
+    cursor: pointer;
+    line-height: 1;
+}
+
+    /* Filled circle */
+    .application.sheet.actor.actor-v2
+    .custom-system-component-contents[data-key="keyFocusCircles"]
+    .focus-circle.is-filled {
+        background: #5d142b;
+    }
+
+    /* Hover */
+    .application.sheet.actor.actor-v2
+    .custom-system-component-contents[data-key="keyFocusCircles"]
+    .focus-circle:hover {
+        box-shadow: 0 0 2px #5d142b;
+    }
+
+
+
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents input[type="text"] {
+    background: transparent !important;
+    border: none;
+    box-shadow: none;
+}
+
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key^="keyCurrentHP"] input {
+    font-family: "Modesto Condensed", serif !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    line-height: 24px !important;
+    color: black;
+    background: #f3eee2;
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key^="money"] input {
+    box-sizing: border-box;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+    border-radius: 4px;
+}
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key^="LText"] {
+    font-family: "Modesto Condensed", serif !important;
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    line-height: 24px !important;
+    color: #f5e9d0;
+}
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key^="BigText"] {
+    font-family: "Modesto Condensed", serif !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    line-height: 24px !important;
+    color: black;
+}
+
+
+/* CSB Label component — typography */
+.application.sheet.actor.actor-v2
+.custom-system-label.custom-system-label-title {
+    font-family: "Modesto Condensed", serif !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    line-height: 24px !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    position: relative;
+    top: 2px;
+    color: black;
+}
+
+.application.sheet.actor.actor-v2
+.custom-system-label.custom-system-label-subtitle {
+    font-family: "Modesto Condensed", serif !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    line-height: 24px !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    margin: 0;
+    position: relative;
+    top: 8px;
+    color: #7A0000;
+}
+
+
+/* =========================================
+   FANTASY FRAME — CSB KEY: basePanel
+   ========================================= */
+/* Fantasy panels — any number */
+
+.application.sheet.actor.actor-v2 header.window-header,
+.application.sheet.actor.actor-v2 header.window-header * {
+    color: white !important;
+}
+
+.application.sheet.actor.actor-v2
+.custom-system-component-contents[data-key^="fp_"] {
+    position: relative;
+    box-sizing: border-box;
+    padding: 4px;
+    background: #faf5e8;
+    color: #382d1e;
+    border: 2px solid #98733d;
+    border-radius: 0;
+    box-shadow: inset 0 0 0 1px #e4d4b2;
+}
+
+    /* Decorative inner border */
+    .application.sheet.actor.actor-v2
+    .custom-system-component-contents[data-key^="fp_"]::before {
+        content: "";
+        position: absolute;
+        inset: 4px;
+        border: 1px solid #c6aa74;
+        pointer-events: none;
+    }
+
+
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Weak."] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Resist."] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Imune."] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Weak"] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Resist"] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.application.sheet.actor.actor-v2
+div.custom-system-component-contents[data-key^="NBG_Imune"] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+
+.application.sheet.actor.actor-v2 .grid.grid-3col.flex-group-center {
+    row-gap: 0 !important;
+    column-gap: 0 !important;
+}
+
+.application.sheet.actor.actor-v2 {
+    --fantasy-bg: #f3eee2;
+    --fantasy-panel: #faf7ef;
+    --fantasy-panel-raised: #eae1cf;
+    --fantasy-gold: #98733d;
+    --fantasy-gold-dim: #c8b58f;
+    --fantasy-text: #352f26;
+    --fantasy-muted: #776d5d;
+    background: var(--fantasy-bg);
+    color: var(--fantasy-text);
+}
+
+    /* Main sheet background */
+    .application.sheet.actor.actor-v2 .window-content {
+        background: #dad6cb;
+        color: var(--fantasy-text);
+    }
+
+    /* Character header */
+    .application.sheet.actor.actor-v2 .sheet-header {
+        color: var(--fantasy-text);
+    }
+
+    /* Headings */
+    .application.sheet.actor.actor-v2 h1,
+    .application.sheet.actor.actor-v2 h2,
+    .application.sheet.actor.actor-v2 h3 {
+        color: var(--fantasy-gold);
+        border-color: var(--fantasy-gold-dim);
+    }
+
+    /* Inputs */
+    .application.sheet.actor.actor-v2 input,
+    .application.sheet.actor.actor-v2 select,
+    .application.sheet.actor.actor-v2 textarea {
+        background: #fffdf8;
+        color: var(--fantasy-text);
+        border: 1px solid var(--fantasy-gold-dim);
+        border-radius: 3px;
+    }
+
+    /* Buttons */
+    .application.sheet.actor.actor-v2 button {
+        background: var(--fantasy-panel-raised);
+        color: var(--fantasy-text);
+        border: 1px solid var(--fantasy-gold-dim);
+        border-radius: 3px;
+    }
+
+        .application.sheet.actor.actor-v2 button:hover {
+            border-color: var(--fantasy-gold);
+            color: var(--fantasy-gold);
+        }
+
+    /* Hide only the original Actor profile image */
+    .application.sheet.actor.actor-v2
+    .custom-system-actor-content > .sheet-header > .profile-img-container {
+        display: none !important;
+    }
+
+    .application.sheet.actor.actor-v2 [data-key^="TextE_"] {
+        background-color: #ffffff;
+        padding: 8px;
+        margin: 8 px;
+        box-sizing: border-box;
+        border-radius: 0;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        border-radius: 4px;
+        min-height: inherit;
+    }
+
+    .application.sheet.actor.actor-v2 [data-key^="TextE1_"] {
+        background-color: #ffffff;
+        padding: 8px;
+        margin: 8 px;
+        box-sizing: border-box;
+        border-radius: 0;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        border-radius: 4px;
+        min-height: inherit;
+    }
+
+.application.sheet.actor a.content-link {
+    background-color: #ffffff;
+}
+
+.application.sheet.actor .scg-picture,
+.application.sheet.actor .scg-picture-wrapper {
+    margin: 0 !important;
+}
+
+    .application.sheet.actor .scg-picture img {
+        margin: 0 !important;
+    }
+
+.application.sheet.actor.actor-v2
+details.custom-system-details-noHR > hr {
+    display: none !important;
+}
+
+/*ITEM CONFIGURATIONS*/
+
+.application.sheet.custom-system.item.item-v2 {
+    --fantasy-bg: #f3eee2;
+    --fantasy-panel: #faf7ef;
+    --fantasy-panel-raised: #eae1cf;
+    --fantasy-gold: #98733d;
+    --fantasy-gold-dim: #c8b58f;
+    --fantasy-text: #352f26;
+    --fantasy-muted: #776d5d;
+    background: var(--fantasy-bg);
+    color: var(--fantasy-text);
+}
+
+    /* Main sheet background */
+    .application.sheet.custom-system.item.item-v2 .window-content {
+        background: var(--fantasy-bg);
+        color: var(--fantasy-text);
+    }
+
+    /* Item header */
+    .application.sheet.custom-system.item.item-v2 .sheet-header {
+        background: var(--fantasy-panel);
+        border-bottom: 2px solid var(--fantasy-gold-dim);
+        color: var(--fantasy-text);
+    }
+
+    /* Headings */
+    .application.sheet.custom-system.item.item-v2 h1,
+    .application.sheet.custom-system.item.item-v2 h2,
+    .application.sheet.custom-system.item.item-v2 h3 {
+        color: var(--fantasy-gold);
+        border-color: var(--fantasy-gold-dim);
+    }
+
+    /* Inputs */
+    .application.sheet.custom-system.item.item-v2 input,
+    .application.sheet.custom-system.item.item-v2 select,
+    .application.sheet.custom-system.item.item-v2 textarea {
+        background: #fffdf8;
+        color: var(--fantasy-text);
+        border: 1px solid var(--fantasy-gold-dim);
+        border-radius: 3px;
+    }
+
+    /* Buttons */
+    .application.sheet.custom-system.item.item-v2 button {
+        background: var(--fantasy-panel-raised);
+        color: var(--fantasy-text);
+        border: 1px solid var(--fantasy-gold-dim);
+        border-radius: 3px;
+    }
+
+        .application.sheet.custom-system.item.item-v2 button:hover {
+            border-color: var(--fantasy-gold);
+            color: var(--fantasy-gold);
+        }
+
+    /* Item sheet tab navigation */
+    .application.sheet.custom-system.item.item-v2 nav.custom-tabs {
+        background-color: #493526;
+        padding: 4px 8px;
+        box-sizing: border-box;
+        border: 2px solid #98733d;
+        border-radius: 4px;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        row-gap: 0;
+    }
+
+        /* Individual tabs */
+        .application.sheet.custom-system.item.item-v2 nav.custom-tabs a.item {
+            color: #f5e9d0;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 6px 20px;
+            border: none;
+            background: transparent;
+        }
+
+
+            /* Hover: text color only */
+            .application.sheet.custom-system.item.item-v2 nav.custom-tabs a.item:hover {
+                color: #ffffff;
+                background: transparent;
+                border: none;
+            }
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="NBG_"] {
+        background-color: #f3eee2;
+        padding: 4px 8px;
+        box-sizing: border-box;
+        border-radius: 0;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        border-radius: 4px;
+    }
+
+
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="SBG_"] {
+        box-sizing: border-box;
+        border-radius: 0;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        border-radius: 4px;
+    }
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="TextE_"] {
+        background-color: #ffffff;
+        padding: 4px 8px;
+        box-sizing: border-box;
+        border-radius: 0;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        border-radius: 4px;
+        min-height: inherit;
+    }
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="TextE2_"] {
+        background-color: #ffffff;
+        padding: 4px 8px;
+        box-sizing: border-box;
+        border-radius: 4px;
+        box-shadow: inset 0 0 0 1px #e4d4b2;
+        min-height: inherit;
+    }
+
+
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="BlankP_"] {
+        row-gap 0;
+        column-gap: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    .application.sheet.custom-system.item.item-v2 [data-key^="LBG_"] {
+        background-color: #faf5e8;
+    }
+
+    .application.sheet.custom-system.item.item-v2
+    .custom-system-label.custom-system-label-title {
+        font-family: "Modesto Condensed", serif !important;
+        font-size: 24px !important;
+        font-weight: 700 !important;
+        line-height: 24px !important;
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+        position: relative;
+        top: 2px;
+        color: black;
+    }
+
+a.content-link[data-type="Item"] {
+    background-color: #f3eee2 !important;
+}
+
+.application.sheet.actor.actor-v2 a.content-link[data-type="Item"] {
+    background-color: #eae3d3 !important;
+}
+
+/* Odd rows: 1, 3, 5, 7... */
+.application.sheet.custom-system.item.item-v2 table tr:nth-child(odd),
+.application.sheet.actor.actor-v2 table tr:nth-child(odd) {
+    background-color: #f3eee2 !important;
+}
+
+/* Even rows: 2, 4, 6, 8... */
+.application.sheet.custom-system.item.item-v2 table tr:nth-child(even),
+.application.sheet.actor.actor-v2 table tr:nth-child(even) {
+    background-color: #eae3d3 !important;
+}
+
+/* Let cells inherit row colors */
+.application.sheet.custom-system.item.item-v2 table td,
+.application.sheet.actor.actor-v2 table td {
+    background: transparent !important;
+}
+
